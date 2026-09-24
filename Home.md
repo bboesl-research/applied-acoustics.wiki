@@ -4,5 +4,4 @@ This Wiki contains project documentation, experimental notes, and materials for 
 
 ## Projects
 
-### Microgels to Cells
-[Open the Microgels to Cells Pilot Study](Microgels-to-Cells-Pilot-Study)
+### [Microgels to Cells Pilot Study](Microgels-to-Cells-Pilot-Study)
