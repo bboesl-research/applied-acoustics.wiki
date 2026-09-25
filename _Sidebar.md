@@ -8,7 +8,7 @@
 
 ## Microgels to Cells
 
-- [Home: Microgels to Cells Pilot Study](Home:Microgels-to-Cells-Pilot-Study)
+- [Home: Microgels to Cells Pilot Study](Home:-Microgels-to-Cells-Pilot-Study)
 - [Experimental Progression](Experimental-Progression)
 - [Results and Detectability](Results-and-Detectability)
 - [Modeling and Predictions](Modeling-and-Predictions)
