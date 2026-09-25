@@ -6,7 +6,7 @@
 - [Spectral Analysis](Spectral-Analysis)
 - [References](References)
 
-## Microgels to Cells
+# Microgels to Cells
 
 - [Home: Microgels to Cells Pilot Study](Microgels-to-Cells-Pilot-Study)
 - [Experimental Progression](Experimental-Progression)
