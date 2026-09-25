@@ -20,11 +20,11 @@ The list includes both laboratory work and broader technical references. Individ
 
 3. **Bracho Perez, V., Seisdedos, G., Dickerson, D. A., Pantea, C., Davis, E. S., Rockward, T., & Boesl, B.**  
    *Sound Speed Detection of Disease-Relevant Mechanical Changes in Microgel Suspensions: A Proof-of-Concept for Liquid Biopsy.*  
-   Laboratory manuscript/source material used for the SFAI microgel workflow documented in this wiki.
+   Soon to be published.
 
 4. **Bracho Perez, V., Seisdedos, G., Pantea, C., Davis, E. S., Rockward, T., Dickerson, D. A., & Boesl, B.**  
    *Investigating the Effects of Receiver Bandwidth on Sound Speed Measurements Across Materials.*  
-   Laboratory manuscript/source material used for the receiver-bandwidth discussion and SFAI acquisition/processing workflow.
+   Manuscript under review.
 
 ---
 
@@ -35,12 +35,22 @@ The list includes both laboratory work and broader technical references. Individ
    **Polymer Testing**, 143, 108678, 2025.  
    DOI: https://doi.org/10.1016/j.polymertesting.2024.108678
 
-6. **Seisdedos, G.**  
+6. **Caluk, N., Seisdedos, G., & Azizinamini, A.**  
+   *Destructive and non-destructive testing of potential lunar polymer concrete for future lunar habitable infrastructure.*  
+   **Construction and Building Materials**, 405, 133395, 2023.  
+   DOI: https://doi.org/10.1016/j.conbuildmat.2023.133395
+
+7. **Seisdedos, G., Viamontes, E., Salazar, E., Ontiveros, M., Pantea, C., Davis, E. S., Rockward, T., McDaniel, D., & Boesl, B.**  
+   *Assessment and Non-Destructive Evaluation of the Influence of Residual Solvent on a Two-Part Epoxy-Based Adhesive Using Ultrasonics.*  
+   **Applied Sciences**, 13(6), 3883, 2023.  
+   DOI: https://doi.org/10.3390/app13063883
+
+8. **Seisdedos, G.**  
    *Non-Destructive Evaluation of Polymeric Materials Using Ultrasonics and Magneto-Electric Nanoparticles.*  
    Ph.D. dissertation, Florida International University, 2023.  
    FIU Digital Commons: https://digitalcommons.fiu.edu/record/14000
 
-7. **Bracho Perez, V., Seisdedos, G., Dickerson, D. A., Pantea, C., Davis, E. S., Rockward, T., & Boesl, B.**  
+9. **Bracho Perez, V., Seisdedos, G., Dickerson, D. A., Pantea, C., Davis, E. S., Rockward, T., & Boesl, B.**  
    *Foundational insights into the mechanical and molecular evolution of porcine skin gelatin during gelation.*  
    **Polymer Testing**, 159, 109194, 2026.  
    DOI: https://doi.org/10.1016/j.polymertesting.2026.109194
