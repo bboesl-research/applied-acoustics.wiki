@@ -1,6 +1,6 @@
-# Acoustic Measurement Analysis Methods
+# Acoustic Measurement Methods
 
-- [Home](Home)
+- [Home: Acoustic Measurement Methods](Home)
 - [SFAI](SFAI)
 - [Through-Transmission Ultrasonics](Through-Transmission)
 - [Spectral Analysis](Spectral-Analysis)
@@ -8,7 +8,7 @@
 
 ## Microgels to Cells
 
-- [Microgels to Cells Pilot Study](Microgels-to-Cells-Pilot-Study)
+- [Home: Microgels to Cells Pilot Study](Microgels-to-Cells-Pilot-Study)
 - [Experimental Progression](Experimental-Progression)
 - [Results and Detectability](Results-and-Detectability)
 - [Modeling and Predictions](Modeling-and-Predictions)
