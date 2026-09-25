@@ -1,6 +1,6 @@
 # Acoustic Measurement Methods
 
-- [Home: Acoustic Measurement Methods](Acoustic Measurement Methods)
+- [Home: Acoustic Measurement Methods](Acoustic-Measurement-Methods)
 - [SFAI](SFAI)
 - [Through-Transmission Ultrasonics](Through-Transmission)
 - [Spectral Analysis](Spectral-Analysis)
